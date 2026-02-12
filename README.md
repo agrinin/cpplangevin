@@ -19,7 +19,7 @@ This codebase implements full 3D Langevin dynamics simulations for dielectric na
 * **Multiple Integrators:** Euler-Maruyama (fast) and Runge-Kutta 1.5 (accurate)
 * **MPI Support:** Parallel execution for multiple trajectories
 
-This is a C++ port and enhancement of [pylangevin](https://github.com/agrinin/pylangevin), offering ~10x speedup for production simulations.
+This is a C++ port and enhancement of [pylangevin](https://github.com/agrinin/pylangevin), offering ~10x speedup.
 
 ### Physics
 
