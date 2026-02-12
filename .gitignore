@@ -1,0 +1,63 @@
+﻿# Build directories
+build/
+build_*/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.out
+*.err
+*.so
+*.dylib
+*.dll
+*.exe
+
+# CMake generated files (but keep CMakeLists.txt!)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+!**/CMakeLists.txt
+
+# Results and data
+results_*/
+simulation_results*/
+*.txt
+*.dat
+*.csv
+!README.txt
+!CMakeLists.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+
+# MPI/cluster output
+slurm-*.out
+*.pbs.o*
+*.pbs.e*
+
+# Profiling
+*.prof
+gmon.out
